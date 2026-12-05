@@ -1,0 +1,138 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Legendre, Guillaume Yann Theodore": {
+      "orcid": "0000-0002-7590-2573",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        }
+      ]
+    },
+    "Moyne, Maeva": {
+      "orcid": "0000-0002-0204-8425",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        }
+      ]
+    },
+    "Domínguez-Borràs, Judith": {
+      "orcid": "0000-0003-3233-5713",
+      "affiliations": [
+        {
+          "name": "University of Barcelona"
+        }
+      ]
+    },
+    "Kumar, Samika": {},
+    "Sterpenich, Virginie": {
+      "orcid": "0000-0002-2125-833X",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        }
+      ]
+    },
+    "Schwartz, Sophie": {
+      "orcid": "0000-0001-7718-4053",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        }
+      ]
+    },
+    "Arnal, Luc Henri": {
+      "orcid": "0000-0002-2226-6497",
+      "affiliations": [
+        {
+          "name": "Institut Pasteur"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.8407716",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/texcom/tgac003",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41598-025-01560-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2022.09.05.506631",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001139",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001139",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.cub.2015.06.043",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Scream's roughness grants privileged access to the brain during sleep.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "19.30 GB (107 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains EEG recordings from 17 participants collected before, during, and after an evening-to-morning sleep session. During the recordings, participants heard sounds of varying emotional intensity: pseudo-words spoken in angry or neutral voices, and loudly shouted or screamed vocalizations. It was assembled to study how the acoustic roughness of screams gives them privileged access to the brain during sleep.",
+  "methods_description": "EEG was recorded with Brain Products amplifiers at 500 Hz in BrainVision format across pre-sleep, sleep, and post-sleep sessions. Auditory stimuli were emotional pseudo-words (angry or neutral prosody) and screamed or shouted vocalizations. Event markers are provided in events.tsv.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+    },
+    {
+      "term": "auditory processing"
+    },
+    {
+      "term": "screams"
+    },
+    {
+      "term": "roughness"
+    }
+  ],
+  "source_hash": "ef8ae34f4691037d6e212e05379c2fbf72b5f66c3ce597e2c9dd34b0cd1216c6"
+}

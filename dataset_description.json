@@ -1,0 +1,32 @@
+{
+  "Name": "Scream's roughness grants privileged access to the brain during sleep.",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Legendre, Guillaume Yann Theodore",
+    "Moyne, Maeva",
+    "Domínguez-Borràs, Judith",
+    "Kumar, Samika",
+    "Sterpenich, Virginie",
+    "Schwartz, Sophie",
+    "Arnal, Luc Henri"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.8407716",
+      "URL": "https://zenodo.org/records/8407716"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1093/texcom/tgac003",
+    "https://zenodo.org/records/8407716",
+    "https://doi.org/10.1038/s41598-025-01560-8",
+    "https://doi.org/10.1101/2022.09.05.506631"
+  ],
+  "EthicsApprovals": [
+    "Finally, all participants gave written informed consent, and the experimental protocol was approved by the local Ethical Committee of the University of Geneva, in accordance with the Declaration of Helsinki. (https://doi.org/10.1093/texcom/tgac003)"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

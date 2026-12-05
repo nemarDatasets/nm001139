@@ -1,0 +1,18 @@
+{
+  "TaskName": "emosleepexpsleep50hz",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 28586.578,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 12,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 5,
+  "TriggerChannelCount": 0
+}

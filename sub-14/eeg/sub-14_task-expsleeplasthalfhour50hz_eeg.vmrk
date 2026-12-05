@@ -1,0 +1,82 @@
+Brain Vision Data Exchange Marker File, Version 2.0
+; Data created from history path: Subject_14_EXP_sleep_last_half_hour/Raw Data/50Hz
+; The channel numbers are related to the channels in the exported file.
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-14_task-expsleeplasthalfhour50hz_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+; <Size in data points>, <Channel number (0 = marker is related to all channels)>,
+; <Date (YYYYMMDDhhmmssuuuuuu)>, Visible
+; Fields are delimited by commas, some fields may be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=New Segment,,1,1,0,19000101000000000000
+Mk2=Stimulus,S2255,829373,1,0
+Mk3=Stimulus,S2021,831360,1,0
+Mk4=Stimulus,S2020,835836,1,0
+Mk5=Stimulus,S2020,839173,1,0
+Mk6=Stimulus,S2010,844569,1,0
+Mk7=Stimulus,S2011,849940,1,0
+Mk8=Stimulus,S2011,852866,1,0
+Mk9=Stimulus,S2021,857743,1,0
+Mk10=Stimulus,S2021,860350,1,0
+Mk11=Stimulus,S2020,864886,1,0
+Mk12=Stimulus,S8020,868563,1,0
+Mk13=Stimulus,S2010,873181,1,0
+Mk14=Stimulus,S2010,875820,1,0
+Mk15=Stimulus,S2011,880404,1,0
+Mk16=Stimulus,S2011,883007,1,0
+Mk17=Stimulus,S2021,887804,1,0
+Mk18=Stimulus,S2011,891773,1,0
+Mk19=Stimulus,S2021,896401,1,0
+Mk20=Stimulus,S2020,900940,1,0
+Mk21=Stimulus,S2011,903797,1,0
+Mk22=Stimulus,S2020,907318,1,0
+Mk23=Stimulus,S2011,912072,1,0
+Mk24=Stimulus,S2072,916670,1,0
+Mk25=Stimulus,S2070,920811,1,0
+Mk26=Stimulus,S2072,924084,1,0
+Mk27=Stimulus,S2070,929027,1,0
+Mk28=Stimulus,S2070,932577,1,0
+Mk29=Stimulus,S2071,936925,1,0
+Mk30=Stimulus,S2071,941917,1,0
+Mk31=Stimulus,S2070,947170,1,0
+Mk32=Stimulus,S2071,951931,1,0
+Mk33=Stimulus,S2070,954659,1,0
+Mk34=Stimulus,S2072,959496,1,0
+Mk35=Stimulus,S2071,963703,1,0
+Mk36=Stimulus,S2070,967214,1,0
+Mk37=Stimulus,S2071,970647,1,0
+Mk38=Stimulus,S2070,974954,1,0
+Mk39=Stimulus,S2072,979521,1,0
+Mk40=Stimulus,S2070,982273,1,0
+Mk41=Stimulus,S2072,985229,1,0
+Mk42=Stimulus,S2070,990718,1,0
+Mk43=Stimulus,S2072,993538,1,0
+Mk44=Stimulus,S2072,998363,1,0
+Mk45=Stimulus,S2070,1001116,1,0
+Mk46=Stimulus,S8011,1006017,1,0
+Mk47=Stimulus,S2011,1009062,1,0
+Mk48=Stimulus,S2021,1011970,1,0
+Mk49=Stimulus,S2010,1016120,1,0
+Mk50=Stimulus,S2011,1020486,1,0
+Mk51=Stimulus,S2010,1024191,1,0
+Mk52=Stimulus,S2010,1027061,1,0
+Mk53=Stimulus,S2011,1030813,1,0
+Mk54=Stimulus,S2011,1036148,1,0
+Mk55=Stimulus,S2021,1039661,1,0
+Mk56=Stimulus,S2021,1042495,1,0
+Mk57=Stimulus,S2011,1045720,1,0
+Mk58=Stimulus,S2021,1048615,1,0
+Mk59=Stimulus,S2010,1052841,1,0
+Mk60=Stimulus,S2021,1056400,1,0
+
+[Marker User Infos]
+; Each entry: Prop<Number>=Mk<Marker number>,<Type>,<Name>,<Value>,<Value2>,...,<ValueN>
+; Property number must be unique. Types can be int, single, string, bool, byte, double, uint
+; or arrays of those, indicated int-array etc
+; Array types have more than one value, number of values determines size of array.
+; Fields are delimited by commas, commas in strings are written \1
+; Properties are assigned to markers using their marker number.

@@ -1,0 +1,174 @@
+Brain Vision Data Exchange Marker File, Version 2.0
+; Data created from history path: Subject_06_EXP_postsleep_bis/Raw Data/50Hz
+; The channel numbers are related to the channels in the exported file.
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-06_task-exppostsleepbis50hz_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+; <Size in data points>, <Channel number (0 = marker is related to all channels)>,
+; <Date (YYYYMMDDhhmmssuuuuuu)>, Visible
+; Fields are delimited by commas, some fields may be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=New Segment,,1,1,0,19000101000000000000
+Mk2=Stimulus,S 255,164467,1,0
+Mk3=Stimulus,S  61,166784,1,0
+Mk4=Stimulus,S8060,171023,1,0
+Mk5=Stimulus,S  60,174359,1,0
+Mk6=Stimulus,S8050,179755,1,0
+Mk7=Stimulus,S  51,185127,1,0
+Mk8=Stimulus,S8051,188052,1,0
+Mk9=Stimulus,S8061,192929,1,0
+Mk10=Stimulus,S8061,195536,1,0
+Mk11=Stimulus,S  60,200073,1,0
+Mk12=Stimulus,S8060,203749,1,0
+Mk13=Stimulus,S  50,208367,1,0
+Mk14=Stimulus,S  50,211006,1,0
+Mk15=Stimulus,S  51,215589,1,0
+Mk16=Stimulus,S  51,218193,1,0
+Mk17=Stimulus,S  61,222990,1,0
+Mk18=Stimulus,S  51,226959,1,0
+Mk19=Stimulus,S  61,231587,1,0
+Mk20=Stimulus,S  60,236125,1,0
+Mk21=Stimulus,S  51,238983,1,0
+Mk22=Stimulus,S  60,242503,1,0
+Mk23=Stimulus,S  51,247258,1,0
+Mk24=Stimulus,S  92,251856,1,0
+Mk25=Stimulus,S  90,255997,1,0
+Mk26=Stimulus,S  92,259269,1,0
+Mk27=Stimulus,S  90,264213,1,0
+Mk28=Stimulus,S  90,267763,1,0
+Mk29=Stimulus,S8091,272111,1,0
+Mk30=Stimulus,S8091,277103,1,0
+Mk31=Stimulus,S8090,282355,1,0
+Mk32=Stimulus,S  91,287117,1,0
+Mk33=Stimulus,S  90,289844,1,0
+Mk34=Stimulus,S  92,294682,1,0
+Mk35=Stimulus,S  91,298888,1,0
+Mk36=Stimulus,S  90,302400,1,0
+Mk37=Stimulus,S  91,305833,1,0
+Mk38=Stimulus,S  90,310140,1,0
+Mk39=Stimulus,S  92,314707,1,0
+Mk40=Stimulus,S8090,317458,1,0
+Mk41=Stimulus,S  92,320414,1,0
+Mk42=Stimulus,S  90,325904,1,0
+Mk43=Stimulus,S  92,328724,1,0
+Mk44=Stimulus,S  92,333548,1,0
+Mk45=Stimulus,S  90,336302,1,0
+Mk46=Stimulus,S  51,341202,1,0
+Mk47=Stimulus,S  51,344248,1,0
+Mk48=Stimulus,S  61,347156,1,0
+Mk49=Stimulus,S  50,351305,1,0
+Mk50=Stimulus,S  51,355671,1,0
+Mk51=Stimulus,S  50,359377,1,0
+Mk52=Stimulus,S1050,362247,1,0
+Mk53=Stimulus,S1051,365999,1,0
+Mk54=Stimulus,S1051,371334,1,0
+Mk55=Stimulus,S1061,374846,1,0
+Mk56=Stimulus,S1061,377680,1,0
+Mk57=Stimulus,S  51,380905,1,0
+Mk58=Stimulus,S8061,383800,1,0
+Mk59=Stimulus,S  50,388026,1,0
+Mk60=Stimulus,S  61,391585,1,0
+Mk61=Stimulus,S  50,394215,1,0
+Mk62=Stimulus,S  60,398910,1,0
+Mk63=Stimulus,S  51,403050,1,0
+Mk64=Stimulus,S  60,406118,1,0
+Mk65=Stimulus,S  60,409723,1,0
+Mk66=Stimulus,S  61,412466,1,0
+Mk67=Stimulus,S  51,416426,1,0
+Mk68=Stimulus,S  91,419846,1,0
+Mk69=Stimulus,S1092,424799,1,0
+Mk70=Stimulus,S1092,428435,1,0
+Mk71=Stimulus,S1091,431987,1,0
+Mk72=Stimulus,S1091,436137,1,0
+Mk73=Stimulus,S1090,439261,1,0
+Mk74=Stimulus,S  92,442452,1,0
+Mk75=Stimulus,S8090,445630,1,0
+Mk76=Stimulus,S8090,449437,1,0
+Mk77=Stimulus,S  91,453227,1,0
+Mk78=Stimulus,S8091,458667,1,0
+Mk79=Stimulus,S8090,461940,1,0
+Mk80=Stimulus,S8091,465227,1,0
+Mk81=Stimulus,S  90,468392,1,0
+Mk82=Stimulus,S  91,471848,1,0
+Mk83=Stimulus,S8090,474605,1,0
+Mk84=Stimulus,S8092,477192,1,0
+Mk85=Stimulus,S  91,481158,1,0
+Mk86=Stimulus,S8092,485035,1,0
+Mk87=Stimulus,S8090,489098,1,0
+Mk88=Stimulus,S8092,493470,1,0
+Mk89=Stimulus,S  92,497072,1,0
+Mk90=Stimulus,S  61,502228,1,0
+Mk91=Stimulus,S  51,505024,1,0
+Mk92=Stimulus,S8050,509563,1,0
+Mk93=Stimulus,S  60,512384,1,0
+Mk94=Stimulus,S  60,517221,1,0
+Mk95=Stimulus,S  51,522394,1,0
+Mk96=Stimulus,S  50,525487,1,0
+Mk97=Stimulus,S  51,529487,1,0
+Mk98=Stimulus,S  60,533817,1,0
+Mk99=Stimulus,S8060,538733,1,0
+Mk100=Stimulus,S  61,541953,1,0
+Mk101=Stimulus,S  50,545922,1,0
+Mk102=Stimulus,S  60,550560,1,0
+Mk103=Stimulus,S  60,553239,1,0
+Mk104=Stimulus,S  51,555953,1,0
+Mk105=Stimulus,S1061,560907,1,0
+Mk106=Stimulus,S1060,563857,1,0
+Mk107=Stimulus,S1060,569276,1,0
+Mk108=Stimulus,S1051,573138,1,0
+Mk109=Stimulus,S1050,575887,1,0
+Mk110=Stimulus,S1061,579560,1,0
+Mk111=Stimulus,S1051,582242,1,0
+Mk112=Stimulus,S1091,585992,1,0
+Mk113=Stimulus,S1090,589368,1,0
+Mk114=Stimulus,S1090,594820,1,0
+Mk115=Stimulus,S1091,598438,1,0
+Mk116=Stimulus,S8092,601956,1,0
+Mk117=Stimulus,S8092,604614,1,0
+Mk118=Stimulus,S  91,608383,1,0
+Mk119=Stimulus,S  92,612135,1,0
+Mk120=Stimulus,S  91,616739,1,0
+Mk121=Stimulus,S  91,621333,1,0
+Mk122=Stimulus,S  92,624218,1,0
+Mk123=Stimulus,S  91,626815,1,0
+Mk124=Stimulus,S8090,631323,1,0
+Mk125=Stimulus,S8092,635204,1,0
+Mk126=Stimulus,S  91,640271,1,0
+Mk127=Stimulus,S8091,643344,1,0
+Mk128=Stimulus,S  92,646205,1,0
+Mk129=Stimulus,S  91,649859,1,0
+Mk130=Stimulus,S  91,653230,1,0
+Mk131=Stimulus,S  92,658204,1,0
+Mk132=Stimulus,S  91,661735,1,0
+Mk133=Stimulus,S  92,666954,1,0
+Mk134=Stimulus,S  60,670236,1,0
+Mk135=Stimulus,S  50,674012,1,0
+Mk136=Stimulus,S  51,677049,1,0
+Mk137=Stimulus,S  51,681343,1,0
+Mk138=Stimulus,S  60,685944,1,0
+Mk139=Stimulus,S  51,688649,1,0
+Mk140=Stimulus,S  51,693113,1,0
+Mk141=Stimulus,S 255,991888,1,0
+Mk142=Stimulus,S  51,993965,1,0
+Mk143=Stimulus,S  51,996043,1,0
+Mk144=Stimulus,S8061,1000923,1,0
+Mk145=Stimulus,S8061,1003531,1,0
+Mk146=Stimulus,S8060,1008067,1,0
+Mk147=Stimulus,S8060,1011744,1,0
+Mk148=Stimulus,S8050,1016361,1,0
+Mk149=Stimulus,S8050,1019000,1,0
+Mk150=Stimulus,S8051,1023585,1,0
+Mk151=Stimulus,S8051,1026188,1,0
+Mk152=Stimulus,S  61,1030984,1,0
+
+[Marker User Infos]
+; Each entry: Prop<Number>=Mk<Marker number>,<Type>,<Name>,<Value>,<Value2>,...,<ValueN>
+; Property number must be unique. Types can be int, single, string, bool, byte, double, uint
+; or arrays of those, indicated int-array etc
+; Array types have more than one value, number of values determines size of array.
+; Fields are delimited by commas, commas in strings are written \1
+; Properties are assigned to markers using their marker number.

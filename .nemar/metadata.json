@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Scream's roughness grants privileged access to the brain during sleep.",
-  "description": "This dataset contains overnight EEG recordings from participants exposed to emotionally varied sounds before, during, and after sleep in an evening-to-morning session. Stimuli included angry and neutral pseudo-words and screamed or shouted vocalizations. It supports investigation of how acoustic roughness in screams gives them privileged access to the brain during sleep.",
-  "methods_description": "BrainVision EEG was recorded at 500 Hz in pre-sleep, sleep, and post-sleep sessions during an evening-to-morning experiment. Participants heard pseudo-words uttered with angry or neutral prosody, plus screamed or shouted vocalizations. The BIDS conversion is signal-identical to the source Zenodo release.",
+  "description": "This dataset contains EEG recordings made before, during, and after an evening-to-morning sleep session, while participants heard sounds of varying emotional intensity. Stimuli included angry and neutral pseudo-words and loudly shouted or screamed vocalizations. It supports investigation of how acoustic roughness in screams gives sounds privileged access to the sleeping brain. The data are a BIDS conversion of a Zenodo release (17 subject labels, 53 BrainVision recordings, 500 Hz).",
+  "methods_description": "Overnight EEG was recorded with Brain Products amplifiers at 500 Hz in BrainVision format, in pre-sleep, sleep, and post-sleep sessions. Participants were presented with pseudo-words spoken in angry or neutral voices and with screamed or shouted vocalizations. The experimental protocol was approved by the University of Geneva ethics committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -72,13 +72,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     },
     {
-      "term": "scream"
+      "term": "auditory processing"
     },
     {
-      "term": "auditory roughness"
+      "term": "screams"
     },
     {
-      "term": "NREM sleep"
+      "term": "roughness"
     }
   ],
   "related_identifiers": [
@@ -95,7 +95,7 @@
     {
       "identifier": "10.1038/s41598-025-01560-8",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1101/2022.09.05.506631",
@@ -129,10 +129,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0b568c50dbd04aaeb9cf6cd1f618ed78977ca878152f0b36ae03405b5e132772"
+  "source_hash": "41f5d8336669f0b2a4df6f332d5f53bd9a241193ca099a8e5c23b0a3a7620edf"
 }

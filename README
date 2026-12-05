@@ -16,13 +16,15 @@ Legendre, Guillaume Yann Theodore, Moyne, Maeva, Domínguez-Borràs, Judith, Kum
 Upstream record: Scream's roughness grants privileged access to the brain during sleep., https://doi.org/10.5281/zenodo.8407716 (CC-BY-4.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.1093/texcom/tgac003
 
-Participant count: the upstream record text states no participant count; the 17 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Participant count: the associated publication (https://doi.org/10.1093/texcom/tgac003) reports a final group of 13 participants, of whom 10 had reliable overnight EEG, while the upstream file names carry 17 distinct subject numbers; the Zenodo record does not state why the numbers differ or which subject numbers were excluded, and the labels are used as-is with no mapping added.
 
 ## What was converted
 - Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
 - BrainVision files (header, marker and data file) are copied unmodified apart from file renaming and the references between the three files; the markers are also listed in `events.tsv`.
 
-- The free-text `[Comment]` block of the BrainVision headers (amplifier set-up and impedance table, which the NEMAR identifier screen flags as possible names) was replaced by a one-line note in all 3 headers; channel table, markers and data are unchanged.
+- The free-text `[Comment]` block of the BrainVision headers (amplifier set-up and impedance table, which the NEMAR identifier screen flags as possible names) was emptied (the `[Comment]` section header is kept, its text is removed) in all 3 headers; channel table, markers and data are unchanged.
+
+- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 53 of the 53 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
 
 ## What was left out
 Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.

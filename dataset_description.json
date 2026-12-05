@@ -27,6 +27,6 @@
   "EthicsApprovals": [
     "Finally, all participants gave written informed consent, and the experimental protocol was approved by the local Ethical Committee of the University of Geneva, in accordance with the Declaration of Helsinki. (https://doi.org/10.1093/texcom/tgac003)"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

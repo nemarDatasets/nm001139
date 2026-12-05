@@ -16,6 +16,8 @@ Legendre, Guillaume Yann Theodore, Moyne, Maeva, Domínguez-Borràs, Judith, Kum
 Upstream record: Scream's roughness grants privileged access to the brain during sleep., https://doi.org/10.5281/zenodo.8407716 (CC-BY-4.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.1093/texcom/tgac003
 
+Participant count: the upstream record text states no participant count; the 17 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
 ## What was converted
 - Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
 - BrainVision files (header, marker and data file) are copied unmodified apart from file renaming and the references between the three files; the markers are also listed in `events.tsv`.

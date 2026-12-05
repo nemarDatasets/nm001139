@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Scream's roughness grants privileged access to the brain during sleep.",
-  "description": "A BIDS-formatted EEG dataset of 17 participants recorded during an evening-to-morning experimental session, covering pre-sleep, sleep, and post-sleep periods. Participants heard sounds of varying emotional intensity: pseudo-words spoken in angry or neutral voices, and loudly shouted or screamed vocalizations. The data support investigation of how acoustic roughness in screams gives them privileged access to the brain during sleep.",
-  "methods_description": "Continuous EEG was recorded with a Brain Products system (BrainVision format) at 500 Hz before, during, and after sleep. Auditory stimuli included pseudo-words with angry or neutral prosody and screams or shouted vocalizations. Event markers are provided in events.tsv.",
+  "description": "This dataset contains overnight EEG recordings from participants exposed to emotionally varied sounds before, during, and after sleep in an evening-to-morning session. Stimuli included angry and neutral pseudo-words and screamed or shouted vocalizations. It supports investigation of how acoustic roughness in screams gives them privileged access to the brain during sleep.",
+  "methods_description": "BrainVision EEG was recorded at 500 Hz in pre-sleep, sleep, and post-sleep sessions during an evening-to-morning experiment. Participants heard pseudo-words uttered with angry or neutral prosody, plus screamed or shouted vocalizations. The BIDS conversion is signal-identical to the source Zenodo release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -67,10 +67,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "emotion"
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     },
     {
-      "term": "screams"
+      "term": "scream"
     },
     {
       "term": "auditory roughness"
@@ -93,7 +95,7 @@
     {
       "identifier": "10.1038/s41598-025-01560-8",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1101/2022.09.05.506631",
@@ -132,5 +134,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b8dcd3cdd7f581d76b09ac5a00df2b28cd29682f063de18bdcd2a353a8099397"
+  "source_hash": "0b568c50dbd04aaeb9cf6cd1f618ed78977ca878152f0b36ae03405b5e132772"
 }

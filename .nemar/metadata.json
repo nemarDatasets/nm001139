@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Scream's roughness grants privileged access to the brain during sleep.",
-  "description": "This dataset contains EEG recordings made before, during, and after an evening-to-morning sleep session, while participants heard sounds of varying emotional intensity. Stimuli included angry and neutral pseudo-words and loudly shouted or screamed vocalizations. It supports investigation of how acoustic roughness in screams gives sounds privileged access to the sleeping brain. The data are a BIDS conversion of a Zenodo release (17 subject labels, 53 BrainVision recordings, 500 Hz).",
-  "methods_description": "Overnight EEG was recorded with Brain Products amplifiers at 500 Hz in BrainVision format, in pre-sleep, sleep, and post-sleep sessions. Participants were presented with pseudo-words spoken in angry or neutral voices and with screamed or shouted vocalizations. The experimental protocol was approved by the University of Geneva ethics committee.",
+  "description": "This dataset contains overnight EEG recordings from participants before, during, and after sleep in an evening-to-morning session. Participants heard sounds of varying emotional intensity, including angry or neutral pseudo-words and screamed or shouted vocalizations. It supports investigation of how the acoustic roughness of screams gives sounds privileged access to the brain during sleep.",
+  "methods_description": "EEG was recorded with Brain Products amplifiers at 500 Hz in BrainVision format during pre-sleep, sleep, and post-sleep sessions. Auditory stimuli were pseudo-words spoken with angry or neutral prosody, plus shouted or screamed vocalizations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -69,13 +69,14 @@
     {
       "term": "Emotions",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     },
     {
-      "term": "auditory processing"
+      "term": "screams"
     },
     {
-      "term": "screams"
+      "term": "auditory processing"
     },
     {
       "term": "roughness"
@@ -100,7 +101,7 @@
     {
       "identifier": "10.1101/2022.09.05.506631",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001139",
@@ -135,5 +136,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "41f5d8336669f0b2a4df6f332d5f53bd9a241193ca099a8e5c23b0a3a7620edf"
+  "source_hash": "a4275919056e28e5379f837bb199e0495a8c4c1eadf06708caad41ebe9db61f2"
 }

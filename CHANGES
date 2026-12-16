@@ -1,3 +1,6 @@
+1.0.4 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.3 2026-12-05
   - README: stated how the participant count of the associated publication relates to the subject labels in the tree.
   - README: corrected the description of the emptied BrainVision [Comment] block.

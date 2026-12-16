@@ -6,7 +6,7 @@
   "Authors": [
     "Legendre, Guillaume Yann Theodore",
     "Moyne, Maeva",
-    "Domínguez-Borràs, Judith",
+    "Dom\u00ednguez-Borr\u00e0s, Judith",
     "Kumar, Samika",
     "Sterpenich, Virginie",
     "Schwartz, Sophie",
@@ -27,7 +27,7 @@
   "EthicsApprovals": [
     "Finally, all participants gave written informed consent, and the experimental protocol was approved by the local Ethical Committee of the University of Geneva, in accordance with the Declaration of Helsinki. (https://doi.org/10.1093/texcom/tgac003)"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "DatasetDOI": "10.82901/nemar.nm001139"
 }
